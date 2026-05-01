@@ -1,6 +1,10 @@
 # Simple3DViewer
 
-一个基于 Qt6 和 OpenGL 的轻量级 3D 模型查看器。
+> 🎮 Qt + OpenGL 3D 模型查看器 · Assimp 模型加载 · 交互式旋转 / 缩放 / 光照调节
+
+![Build](https://img.shields.io/badge/build-ready-brightgreen) ![CMake](https://img.shields.io/badge/CMake-3.20%2B-blue) ![Qt](https://img.shields.io/badge/Qt-6.5%2B-lightgrey)
+
+一个基于 Qt6 和 OpenGL 的轻量级 3D 模型查看器，适合作为个人作品集和渲染学习项目。
 
 ## 功能特性
 
