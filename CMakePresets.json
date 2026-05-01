@@ -1,0 +1,29 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 20,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "mingw-qt",
+      "displayName": "MinGW (Qt) - default",
+      "generator": "MinGW Makefiles",
+      "binaryDir": "${sourceDir}/build-mingw",
+      "cacheVariables": {
+        "CMAKE_MAKE_PROGRAM": "E:/DevTool/QT/Tools/mingw1310_64/bin/mingw32-make.exe",
+        "CMAKE_C_COMPILER": "E:/DevTool/QT/Tools/mingw1310_64/bin/gcc.exe",
+        "CMAKE_CXX_COMPILER": "E:/DevTool/QT/Tools/mingw1310_64/bin/g++.exe",
+        "Qt6_DIR": "E:/DevTool/QT/6.11.0/mingw_64/lib/cmake/Qt6"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "mingw-qt",
+      "configurePreset": "mingw-qt"
+    }
+  ]
+}
+

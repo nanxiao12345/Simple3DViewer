@@ -1,0 +1,14 @@
+/build/
+/bin/
+/CMakeFiles/
+/CMakeCache.txt
+/*.user
+/*.vcxproj*
+/Makefile
+/*.pro.user
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.log
